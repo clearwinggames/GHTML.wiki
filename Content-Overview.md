@@ -8,3 +8,8 @@ Direct link (github hosted, playable):
 
 2. [IvansCastleArcade](https://clearwinggames.github.io/GHTML/FirstPerson%20Game/ivansCastleArcade.179.html)
 
+Also
+
+[Different URL](../tree/main/FirstPerson%Game/ivansCastleArcade.179.html)
+
+
