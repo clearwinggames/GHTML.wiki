@@ -6,4 +6,5 @@ Direct link (github hosted, playable):
 
 1. [Ivan and the Great Forest](https://clearwinggames.github.io/GHTML/Ivan%20and%20the%20Great%20Forest/ivanGreatForest.205.html)
 
-2. [Ivans Castle Arcade](https://clearwinggames.github.io/GHTML/FirstPerson Game/ivansCastleArcade.179.html)
+2. [IvansCastleArcade](https://clearwinggames.github.io/GHTML/FirstPerson%20Game/ivansCastleArcade.179.html)
+
