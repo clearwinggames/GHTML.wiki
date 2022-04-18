@@ -4,12 +4,6 @@ For now, these are unfinished sketches, however, none of these sketches were wri
 
 Direct link (github hosted, playable): 
 
-[Ivan and the Great Forest](https://clearwinggames.github.io/GHTML/Ivan%20and%20the%20Great%20Forest/ivanGreatForest.205.html)
+1. [Ivan and the Great Forest](https://clearwinggames.github.io/GHTML/Ivan%20and%20the%20Great%20Forest/ivanGreatForest.205.html)
 
-Github File (.g.htm) in another repo:
-
-[Sampson Seabat](../../SampsonSeabat/blob/main/sampsonSeabat.131.g.htm)
-
-Github File (.ghtml) in this repo:
-
-[Ivans Castle Arcade](../blob/main/ivansCastleArcade.109.ghtml)
+2. [Ivans Castle Arcade](https://clearwinggames.github.io/GHTML/FirstPerson Game/ivansCastleArcade.179.html)
